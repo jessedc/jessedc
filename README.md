@@ -2,9 +2,7 @@
 - [linkedin/in/jessedc](https://www.linkedin.com/in/jessedc/)
 - [jessedc.dev](https://jessedc.dev)
 
-### 2026
-
-I'm focusing on building and shipping agentic apps and tools while experimenting with running local LLMs on macOS and Nvidia DGX Spark devices using a variety of coding harnesses like opencode, pi and Zed. 
+## Recent Work
 
 ### Agent Skills
 
